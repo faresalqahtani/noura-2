@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Practice – Radiographic Positioning</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "final",
+  title: "Final Exam Practice",
+  intro: `<p>50 new multiple-choice questions mixing all five chapters, most of them scenario-based, then 20 short-answer questions with model answers.</p>
+<div class="box"><b>Jump to</b><a href="#mcq">50 MCQ</a> · <a href="#short">20 Short answers</a></div>`,
+  prev: ["chapter5.html", "Previous Chapter"],
+  next: ["index.html", "Back to Home"],
+  finalQuiz: [
+    ["A student writes \"ileum\" as part of the hip bone. Why is this wrong?", "The ileum is part of the small intestine; the hip bone part is the ilium", "The ileum is part of the femur", "The ileum is the pelvic girdle", "Nothing is wrong"],
+    ["Which part of the hip bone forms the anterior one-fifth of the acetabulum?", "Pubis", "Ilium", "Ischium", "Sacrum"],
+    ["An elderly patient falls. Which two femoral sites are most commonly fractured?", "Femoral neck and intertrochanteric crest", "Femoral head and condyles", "Greater trochanter and patella", "Shaft and adductor tubercle"],
+    ["Why are the lower limbs rotated medially 15–20° for the AP pelvis and AP hip?", "To place the femoral necks parallel to the IR", "To open the SI joints", "To reduce dose to the knees", "To show the lesser trochanter in profile"],
+    ["The pubic symphysis is classified as:", "Cartilaginous, slightly movable", "Synovial, freely movable", "Synovial, irregular gliding", "Fibrous, immovable"],
+    ["On an AP pelvis, which finding suggests a female patient?", "Wide, shallow pelvis with an oval inlet", "Narrow, deep pelvis with a round inlet", "Heavy bony structure", "Narrow outlet"],
+    ["You palpate the most prominent point of the greater trochanter. It lies at the level of the:", "Pubic symphysis", "Iliac crest", "ASIS", "L4"],
+    ["A trauma patient arrives with a suspected hip fracture. Which projection should NOT be done?", "Modified Cleaves (frog-leg)", "AP pelvis without leg rotation", "Danelius-Miller", "Clements-Nakayama"],
+    ["On an AP pelvis, the femoral necks look foreshortened and the lesser trochanters are fully in profile. The likely cause:", "The legs were left laterally rotated", "The legs were medially rotated 15–20°", "The SID was 102 cm", "The CR was perpendicular"],
+    ["For a unilateral modified Cleaves, what is centred to the grid?", "ASIS of the affected side", "The MSP", "The pubic symphysis", "The iliac crest"],
+    ["The AP hip should show the femoral head:", "Seen through the acetabulum", "Outside the acetabulum", "Superimposed on the ischial tuberosity", "Not visible"],
+    ["You angle the tube 20–25° cephalic for a mediolateral hip. Which method is this?", "Hickey", "Lauenstein", "Danelius-Miller", "Taylor"],
+    ["A post-surgery patient needs a lateral hip and cannot have the hip moved. Which projection fits?", "Danelius-Miller (cross-table) axiolateral", "Lauenstein", "Modified Cleaves", "Hickey"],
+    ["A patient has had both hips replaced and cannot lift the unaffected leg. Which projection is best?", "Clements-Nakayama", "Danelius-Miller", "Lauenstein", "Modified Cleaves"],
+    ["On a Danelius-Miller image, where should a small amount of the lesser trochanter appear?", "On the posterior surface of the femur", "On the anterior surface", "Lateral to the greater trochanter", "Not at all"],
+    ["A patient with a right acetabular fracture is placed RPO (affected side down). What will this show?", "Anterior rim and ilioischial column", "Posterior rim and iliopubic column", "Pelvic inlet", "Femoral necks"],
+    ["Where does the CR enter for the internal oblique Judet?", "5 cm (2 inches) inferior to the ASIS of the affected side", "The pubic symphysis", "2.5 cm above the pubic symphysis", "The iliac crest"],
+    ["A female patient needs a Taylor outlet projection. What is the CR?", "30–45 degrees cephalad", "20–35 degrees cephalad", "40 degrees caudad", "Perpendicular"],
+    ["Which projection gives an axial view of the entire pelvic ring?", "Bridgman inlet", "Taylor outlet", "Judet", "AP hip"],
+    ["Which knee ligaments are found on the sides of the joint?", "Tibial and fibular collateral ligaments", "ACL and PCL", "Menisci", "Patellar ligament"],
+    ["The patella develops in the tendon of the quadriceps femoris at what age?", "3–5 years", "Birth", "10–12 years", "Puberty"],
+    ["Which structure separates the femoral condyles posteriorly?", "Intercondylar fossa", "Patellar surface", "Intercondylar eminence", "Tibial tuberosity"],
+    ["What SID is standard for knee, patella and femur work?", "102 cm (40 inches)", "183 cm (72 inches)", "2 m (6 feet) for all", "76 cm"],
+    ["A thin patient has an ASIS-to-table distance of 18 cm. CR for the AP knee?", "3–5 degrees caudad", "3–5 degrees cephalad", "Perpendicular", "15 degrees caudad"],
+    ["A large patient has an ASIS-to-table distance of 27 cm. CR for the AP oblique knee?", "3–5 degrees cephalad", "3–5 degrees caudad", "Perpendicular", "40 degrees caudad"],
+    ["A patient with a suspected patella fracture needs a lateral knee. Maximum flexion?", "10 degrees", "20–30 degrees", "45 degrees", "70 degrees"],
+    ["On a lateral knee, the anterior medial condyle is farther from the patella than the lateral condyle. Correction needed?", "Rotate the knee more (it is under-rotated)", "Rotate the knee less (it is over-rotated)", "Increase the CR angle", "Decrease the CR angle"],
+    ["On a lateral knee, the inferior lateral condyle projects below the medial condyle. Correction?", "Decrease the CR angle (too much angle)", "Increase the CR angle", "Rotate more", "Flex the knee more"],
+    ["An orthopedist wants to see knee alignment under body weight for valgus deformity. Order:", "AP weight-bearing knees", "PA axial Holmblad", "Lateral knee", "Merchant"],
+    ["Which knee oblique opens the proximal tibiofibular joint?", "AP oblique, medial rotation", "AP oblique, lateral rotation", "AP knee", "Weight-bearing AP"],
+    ["On an AP oblique knee, the fibula is superimposed over the lateral half of the tibia. Which rotation was used?", "Lateral rotation", "Medial rotation", "No rotation", "Hyperextension"],
+    ["A patient kneels on the table with the knee flexed 70°, CR perpendicular to the tibia. This is:", "Holmblad method", "Camp-Coventry method", "Béclère method", "Settegast method"],
+    ["A prone patient has the knee flexed 40°. CR for Camp-Coventry?", "40 degrees caudad", "50 degrees caudad", "40 degrees cephalad", "Perpendicular"],
+    ["Which intercondylar fossa method places the patient supine with the femur at 60° to the tibia?", "Béclère", "Holmblad", "Camp-Coventry", "Merchant"],
+    ["Why is the PA patella preferred over the AP?", "Decreased OID gives better spatial resolution", "Lower kVp", "Shorter SID", "Easier for the patient"],
+    ["On the lateral patella, why is flexion limited to 5–10°?", "More flexion reduces the patellofemoral joint space", "More flexion fractures the patella", "It magnifies the patella", "It hides the fibula"],
+    ["Before a Settegast, the x-ray shows a transverse patella fracture. What should you do?", "Do not perform the Settegast", "Flex the knee fully", "Use a 40° caudad angle", "Use the Merchant method at 90°"],
+    ["Which tangential patella method images both knees at once with a 6-foot SID?", "Merchant", "Settegast", "Holmblad", "Béclère"],
+    ["A femur is too long for one IR, and the injury is near the knee. What should the image include?", "The knee joint (joint closest to the injury)", "The hip only", "Neither joint", "The ankle"],
+    ["For the lateral proximal femur, why is the pelvis rolled 10–15° posteriorly?", "To prevent superimposition of the opposite thigh", "To show the knee", "To open the SI joint", "To profile the patella"],
+    ["Which projection uses the second MCP joint as the CR point?", "Lateral hand", "PA hand", "PA oblique hand", "PA wrist"],
+    ["A patient has a glass fragment in the hand. Best lateral?", "Lateral in extension", "Fan lateral", "PA oblique", "Gaynor-Hart"],
+    ["On a PA oblique hand taken without a sponge, the IP joints are closed. Why?", "The digits were not parallel to the IR", "The CR was on the 3rd MCP", "The hand was rotated 45°", "The collimation was too tight"],
+    ["On a PA hand, the distance between the metacarpal heads is unequal. This suggests:", "Rotation of the hand", "Correct positioning", "Digits separated properly", "Flat hand"],
+    ["For the PA wrist, why is the axilla placed in contact with the table?", "To put the shoulder, elbow and wrist in the same plane", "For patient comfort only", "To reduce dose", "To magnify the carpals"],
+    ["Which PA wrist evaluation criterion confirms no rotation of the distal forearm?", "Open radioulnar joint space", "Superimposed radius and ulna", "Pisiform in profile", "Arch of carpals"],
+    ["A patient has snuffbox tenderness (possible scaphoid fracture). Which projections focus on the scaphoid?", "PA in ulnar deviation and Stecher", "Lateral wrist and Gaynor-Hart", "PA hand and fan lateral", "PA oblique hand and lateral hand"],
+    ["No IR support is available for the Stecher method. What do you do?", "Angle the CR 20° toward the elbow", "Angle the CR 20° toward the fingers", "Skip the projection", "Use 45° wedge"],
+    ["A patient with suspected carpal tunnel syndrome needs which projection?", "Tangential (Gaynor-Hart)", "PA oblique wrist", "Lateral hand", "Stecher"],
+    ["For hand projections, the field extends 2.5 cm proximal to the ulnar styloid. For wrist projections it extends:", "6 cm (2.5 inches) proximal and distal to the wrist joint", "2.5 cm on all sides only", "10 × 10 cm", "43 cm long"]
+  ],
+  shortAnswers: [
+    ["Name the four bones of the pelvis and explain how the pelvic girdle differs.", "Right and left hip bones (innominate), sacrum and coccyx. The pelvic girdle is made of only the two hip bones."],
+    ["Name the three parts of the hip bone and how much of the acetabulum each forms.", "Ilium – superior 2/5; ischium – posterior 2/5; pubis – about 1/5 (anterior)."],
+    ["Describe the femoral neck angle in the average adult and how it changes.", "The neck projects 15–20° anteriorly and 120–130° superiorly from the body; the femur's long axis is 10° from vertical. The angle varies with age, sex and stature: wider (more vertical neck) in children, narrower (more horizontal neck) with a wide pelvis."],
+    ["Give the classification of the hip joint, pubic symphysis and SI joints.", "Hip: synovial, ball and socket, freely movable. Pubic symphysis: cartilaginous, symphysis, slightly movable. SI: synovial, irregular gliding, slightly movable."],
+    ["Explain how to localize the hip joint and femoral neck.", "Palpate the ASIS and the superior margin of the pubic symphysis and connect them. From the midpoint (above the acetabulum), draw a perpendicular line, which runs parallel to the femoral neck. The femoral head is 3.8 cm (1.5 in) and the neck 6.3 cm (2.5 in) distal along it."],
+    ["List the part positioning for the AP pelvis.", "Supine, MSP to grid midline; legs medially rotated 15–20° (if no trauma); heels 20–25 cm apart; femoral necks parallel to IR; equal ASIS–table distance; IR top 2.5–4 cm above the iliac crests. CR perpendicular to the IR centre; field 43 × 35 cm."],
+    ["List three evaluation criteria showing no rotation on an AP pelvis.", "Any three: symmetric ilia; symmetric obturator foramina; ischial spines equally seen; sacrum and coccyx aligned with the pubic symphysis."],
+    ["Describe the bilateral modified Cleaves position and its CR.", "Supine, MSP centred, no rotation; hips and knees flexed, feet drawn up, thighs equally abducted (about 45° from vertical) with soles together. CR perpendicular to the MSP 2.5 cm (1 in) above the pubic symphysis. Contraindicated with suspected fracture or pathology."],
+    ["Compare the Lauenstein and Hickey methods.", "Both are mediolateral hip positions (thigh flexed near 90°, rotated toward the affected side). Lauenstein: perpendicular CR midway between ASIS and symphysis; femoral neck overlapped by the greater trochanter. Hickey: 20–25° cephalic CR entering 2.5 cm more inferior; femoral neck free of superimposition."],
+    ["When is the Clements-Nakayama modification used, and what is its CR?", "For bilateral hip fractures, bilateral hip arthroplasty, or limited movement of the unaffected leg. CR is angled 15° posteriorly and perpendicular to the femoral neck; the grid IR is tilted back 15°."],
+    ["Compare the internal and external oblique Judet positions.", "Internal: affected side up; CR 5 cm inferior to the affected ASIS; shows the posterior rim and iliopubic column. External: affected side down; CR at the pubic symphysis; shows the anterior rim and ilioischial column. Both are 45° posterior obliques."],
+    ["Compare the Taylor and Bridgman methods.", "Taylor (AP axial outlet): CR cephalad, men 20–35°, women 30–45°, entering 5 cm below the superior border of the symphysis; shows the rami without foreshortening. Bridgman (axial inlet): CR 40° caudad at the level of the ASIS; shows the entire pelvic ring."],
+    ["List the knee ligaments and the structures that cushion the knee joint.", "PCL, ACL, tibial collateral ligament (TCL), fibular collateral ligament (FCL). Cushioned by the medial and lateral menisci on the tibial plateaus."],
+    ["State the CR angles for the AP knee based on ASIS-to-tabletop measurement.", "Less than 19 cm: 3–5° caudad; 19–24 cm: 0° (perpendicular); more than 24 cm: 3–5° cephalad. The CR enters 1.3 cm (0.5 in) below the patellar apex."],
+    ["Explain how to tell over-rotation from under-rotation on a lateral knee.", "Over-rotation: anterior surface of the medial condyle closer to the patella, and less tibia–fibular head overlap. Under-rotation: medial condyle farther from the patella, and more tibia–fibular head overlap."],
+    ["Compare the three intercondylar fossa methods.", "Holmblad: PA axial, kneeling or standing, knee flexed 70°, CR perpendicular to the tibia. Camp-Coventry: PA axial, prone, knee flexed 40–50°, CR caudad equal to the flexion. Béclère: AP axial, supine, femur at 60° to the tibia, CR perpendicular to the lower leg 1.3 cm below the patellar apex."],
+    ["Describe the Merchant method.", "Supine with knees at the end of the table on an Axial Viewer; knees raised about 2 in so the femora are parallel to the table; 40° knee flexion; legs strapped; IR on the shins about 1 ft below the patellae; 2 m (6 ft) SID; CR 30° caudad from horizontal, between the patellae. Gives a bilateral tangential image."],
+    ["Describe the part position for the lateral proximal femur and its evaluation criteria.", "IR at the ASIS level; unaffected limb drawn posteriorly and supported; pelvis rolled 10–15° posteriorly. Evaluation: opposite thigh not over the proximal femur; greater trochanter over the distal neck; lesser trochanter visible medially."],
+    ["Compare the lateral hand in extension and the fan lateral.", "Both: ulnar surface on the IR (lateromedial), elbow 90°, styloids superimposed, CR to the 2nd MCP. Extension: digits superimposed, thumb abducted; best for foreign bodies and metacarpal fracture displacement. Fan: digits fanned apart; best to show each phalanx."],
+    ["Describe the Gaynor-Hart method and what it shows.", "Forearm parallel to the table, wrist hyperextended (patient holds the digits back), hand rotated slightly radially; IR centred at the radial styloid. CR 25–30° toward the palm, entering 2.5 cm distal to the base of the 3rd metacarpal. Shows the carpals in an arch, the pisiform in profile and the hamulus of the hamate."]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>
